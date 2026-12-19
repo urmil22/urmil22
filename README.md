@@ -1,5 +1,2 @@
-<div align="center">
-<a href="./terminal-profile-v3.svg?raw=true">
-<img src="./terminal-profile-v3.svg" width="100%" alt="Urmil Bhavsar — Software engineer. Builder. Curious human. React, TypeScript, Backend, AI. Portfolio, LinkedIn, X, Medium and Email." />
-</a>
+<div align="center"><img src="./minimal-profile.svg" width="100%" alt="Urmil Bhavsar. Engineer by profession. Builder by choice. Curious by default. Crafting Software. Exploring Intelligence." />Portfolio   /   LinkedIn   /   X   /   Medium   /   Email
 </div>
